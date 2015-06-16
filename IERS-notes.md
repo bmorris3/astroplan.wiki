@@ -1,5 +1,3 @@
-## IERS notes
-
 My [blog post on UT1-UTC basics](http://bmmorris.blogspot.com/2015/06/ut1-utc-and-astropy.html)
 
 Issue on [leap seconds](https://github.com/astropy/astropy/issues/350)
