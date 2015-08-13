@@ -15,13 +15,14 @@ When planning observations of your favorite targets, what constraints do you con
 * In first half/second half of night
   * i.e.: can I schedule this observation into a first half in September?
 
-### Moon/moons
+### Sun/Moon
 * Moon separation
   * i.e.: Moon must be separated from target by >30 deg 
 * Moon illumination fraction
   * i.e.: Moon illumination fraction must be <0.5
   * Moon duration options – have an option that allows moon above the brightness limit for a short period of time
     * i.e.: moon illumination <0.5 for at least 3 hours
+* Sun separation (for non-optical observers)
 
 ### Solar system
 * Moon-planet separation
