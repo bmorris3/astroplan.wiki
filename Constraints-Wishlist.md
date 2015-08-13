@@ -24,7 +24,7 @@ When planning observations of your favorite targets, what constraints do you con
     * i.e.: moon illumination <0.5 for at least 3 hours
 
 ### Solar system
-* (Solar system) moon-planet separation
+* Moon-planet separation
   * Use `jplephem` to get coordinates for moons and planets at particular times (use case: observe Titan).
 * Planet phase
 
