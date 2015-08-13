@@ -1,4 +1,4 @@
-When planning observations of your favorite targets, what constraints do you consider?
+When planning observations of your favorite targets, what constraints do you consider? Note: we're only looking for constraints that can be calculated analytically, for consideration for inclusion in the `astroplan` package (currently in development). 
 
 # Constraints request list
 ### Altitude-related
