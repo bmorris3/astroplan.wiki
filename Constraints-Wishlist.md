@@ -20,8 +20,11 @@ When planning observations of your favorite targets, what constraints do you con
   * i.e.: Moon must be separated from target by >30 deg 
 * Moon illumination fraction
   * i.e.: Moon illumination fraction must be <0.5
+  * Moon duration options – have an option that allows moon above the brightness limit for a short period of time
+    * i.e.: moon illumination <0.5 for at least 3 hours
 * (Solar system) moon-planet separation
   * Use jplephem to get coordinates for moons and planets at particular times (use case: observe Titan).
+
 
 ### Other
 * Standard star availability
