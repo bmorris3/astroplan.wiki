@@ -1,4 +1,5 @@
 Constraints request list: 
 * Moon-planet separation. Use jplephem to get coordinates for moons and planets at particular times
-* Standard star availability (given a catalog?)
+* Standard star availability. (given a catalog?)
+* Generalized periodic events. Inputs: `t0`, period, duration. (can be useful for eclipsing binaries, transiting exoplanets, variable stars...)
 * 
