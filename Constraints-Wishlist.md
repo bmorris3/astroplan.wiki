@@ -1,18 +1,29 @@
 When planning observations of your favorite targets, what constraints do you consider?
 
-Constraints request list: 
+# Constraints request list
+### Altitude-related
 * Altitude constraints (i.e. imposed by telescope)
   * i.e.: above 10 deg and below 85 deg altitude
-* Nighttime constraints
-  * i.e.: between civil/nautical/astronomical (-6/-12/-18 deg) twilights
 * Airmass constraints
   * i.e.: observable between airmass of 1 and 2
+
+### Time of night
+* Nighttime constraints
+  * i.e.: between civil/nautical/astronomical (-6/-12/-18 deg) twilights
+* Between local-time hours
+  * i.e.: between 7pm and 10pm local time for all nights in December
+* In first half/second half of night
+  * i.e.: can I schedule this observation into a first half in September?
+
+### Moon/moons
 * Moon separation
   * i.e.: Moon must be separated from target by >30 deg 
 * Moon illumination fraction
   * i.e.: Moon illumination fraction must be <0.5
 * (Solar system) moon-planet separation
   * Use jplephem to get coordinates for moons and planets at particular times (use case: observe Titan).
+
+### Other
 * Standard star availability
   * Given a catalog?
 * Generalized periodic events
