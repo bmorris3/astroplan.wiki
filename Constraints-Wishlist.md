@@ -5,6 +5,8 @@ When planning observations of your favorite targets, what constraints do you con
   * i.e.: above 10 deg and below 85 deg altitude
 * Airmass constraints
   * i.e.: observable between airmass of 1 and 2
+* Horizon map
+  * i.e.: map obstructions to views of the sky in particular directions due to trees, buildings, other domes, for example.
 
 ### Time of night
 * Nighttime constraints
