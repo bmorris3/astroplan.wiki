@@ -35,3 +35,6 @@ When planning observations of your favorite targets, what constraints do you con
 * Generalized periodic events
   * Inputs: epoch (`t0`), period, event duration. (can be useful for eclipsing binaries, transiting exoplanets, variable stars...)
   * Ability to specify constraint in terms of *phase*
+
+### Target cuts
+* By magnitude (store this and other metadata on `FixedTarget`)
